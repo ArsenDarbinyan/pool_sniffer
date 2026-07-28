@@ -1,0 +1,18 @@
+[package]
+name = "tmp0"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.37", features = ["full"] }
+tokio-tungstenite = "0.27"
+tungstenite = "0.27"
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+chrono = "0.4"
+futures = "0.3"
+log = "0.4"
+env_logger = "0.11.8"
+#tokio = { version = "1", features = ["full"] }
+futures-util = "0.3"
+solana-client = "2.3"
